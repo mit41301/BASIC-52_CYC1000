@@ -1,0 +1,16 @@
+
+DEVICE 10CL025YU256C8G
+
+QUARTUS_VERSION "18.1.0 Lite Edition"
+
+PIN_M2 -to 50MHz
+
+PIN_N6 -to SW1
+PIN_M6 -to LED[0]
+PIN_T4 -to LED[1]
+PIN_T3 -to LED[2]
+PIN_R3 -to LED[3]
+PIN_T2 -to LED[4]
+PIN_R4 -to LED[5]
+PIN_N5 -to LED[6]
+PIN_N3 -to LED[7]
